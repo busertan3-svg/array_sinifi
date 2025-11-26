@@ -1,0 +1,14 @@
+C:\Users\busenur.ertan\Desktop\Pratikler\array_sinifi\bin\Debug\net10.0\array_sinifi.exe
+C:\Users\busenur.ertan\Desktop\Pratikler\array_sinifi\bin\Debug\net10.0\array_sinifi.deps.json
+C:\Users\busenur.ertan\Desktop\Pratikler\array_sinifi\bin\Debug\net10.0\array_sinifi.runtimeconfig.json
+C:\Users\busenur.ertan\Desktop\Pratikler\array_sinifi\bin\Debug\net10.0\array_sinifi.dll
+C:\Users\busenur.ertan\Desktop\Pratikler\array_sinifi\bin\Debug\net10.0\array_sinifi.pdb
+C:\Users\busenur.ertan\Desktop\Pratikler\array_sinifi\obj\Debug\net10.0\array_sinifi.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\busenur.ertan\Desktop\Pratikler\array_sinifi\obj\Debug\net10.0\array_sinifi.AssemblyInfoInputs.cache
+C:\Users\busenur.ertan\Desktop\Pratikler\array_sinifi\obj\Debug\net10.0\array_sinifi.AssemblyInfo.cs
+C:\Users\busenur.ertan\Desktop\Pratikler\array_sinifi\obj\Debug\net10.0\array_sinifi.csproj.CoreCompileInputs.cache
+C:\Users\busenur.ertan\Desktop\Pratikler\array_sinifi\obj\Debug\net10.0\array_sinifi.dll
+C:\Users\busenur.ertan\Desktop\Pratikler\array_sinifi\obj\Debug\net10.0\refint\array_sinifi.dll
+C:\Users\busenur.ertan\Desktop\Pratikler\array_sinifi\obj\Debug\net10.0\array_sinifi.pdb
+C:\Users\busenur.ertan\Desktop\Pratikler\array_sinifi\obj\Debug\net10.0\array_sinifi.genruntimeconfig.cache
+C:\Users\busenur.ertan\Desktop\Pratikler\array_sinifi\obj\Debug\net10.0\ref\array_sinifi.dll
